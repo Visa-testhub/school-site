@@ -107,3 +107,21 @@ h2 {
 	font-size: 14px;
 	overflow-x: auto;
 }
+
+/* Images */
+img {
+    max-width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+/* Links */
+a {
+    color: var(--cyan);
+}
+
+/* Section divider */
+hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 35px 0;
+}
