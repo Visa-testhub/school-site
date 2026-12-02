@@ -17,5 +17,3 @@ Nginxiin määritetty kaksi virtuaalista web-palvelinta eri document rooteilla.
 - [CSC Pouta HTTP](http://fip-195-148-21-169.kaj.poutavm.fi/)
 
 [Viikkotehtävä 6](http://195.148.21.169/viikko6/)
-
-![Docker ps ja stats](./images/docker-ps-and-stats.png)
