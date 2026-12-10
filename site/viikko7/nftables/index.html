@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viikkotehtävä 7 - nftables</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <main class="page-wrap">
+        <h1>Viikkotehtävä 7 - nftables</h1>
+
+        <p>Palomuuri toteutettiin VisaVM-B-palvelimelle.
+        Testaukset suoritettiin VisaVM-palvelimelta.</p>
+
+        <h2>2. Porttiskannaus ilman palomuuria</h2>
+        <img src="Firewall01.png" alt="Porttiskannaus ennen palomuuria">
+
+        <h2>3. Palomuurin käyttöönotto</h2>
+        <img src="Firewall02.png" alt="Palomuurin säännöt">
+
+        <h3>Porttiskannaus palomuurin käyttöönoton jälkeen</h3>
+        <img src="Firewall03.png" alt="Porttiskannaus palomuurin kanssa">
+
+        <h2>4. Palomuurisääntöjen lisääminen ja poistaminen</h2>
+
+        <h3>HTTP-liikenteen salliminen</h3>
+        <img src="Firewall04.png" alt="HTTP sallittu">
+
+        <h3>HTTP-liikenteen estäminen</h3>
+        <img src="Firewall05.png" alt="HTTP estetty">
+
+        <h3>Sääntöjen suoritusjärjestys</h3>
+        <p>DROP-säännön jälkeen lisätyllä ACCEPT-säännöllä
+        ei ollut vaikutusta.</p>
+        <img src="Firewall06.png" alt="Sääntöjen suoritusjärjestys">
+
+        <h2>5. Liikenteen salliminen IP-osoitteen perusteella</h2>
+
+        <h3>Oikea IP-osoite</h3>
+        <img src="Firewall07.png" alt="Yhteys sallittu IP-osoitteen perusteella">
+
+        <h3>Väärä IP-osoite</h3>
+        <img src="Firewall08.png" alt="Yhteys estetty">
+
+        <h2>6. DROP ja REJECT</h2>
+
+        <h3>DROP</h3>
+        <p>Yhteys aikakatkaistiin noin viiden sekunnin jälkeen.</p>
+        <img src="Firewall09.png" alt="DROP-testi">
+
+        <h3>REJECT</h3>
+        <p>Palomuuri palautti TCP RST -paketin ja
+        yhteysyritys epäonnistui välittömästi.</p>
+        <img src="Firewall10.png" alt="REJECT-testi">
+
+        <h2>7. Tilallinen palomuuri ja connection tracking</h2>
+
+        <h3>Yhteyksien seuranta</h3>
+        <img src="Firewall11.png" alt="Conntrack-tapahtumat">
+
+        <h3>Yhteystilasääntö käytössä</h3>
+        <p>Testissä käytettiin porttia 8002, koska portti 8000
+        oli jo käytössä toisella sovelluksella.</p>
+        <img src="Firewall12.png" alt="Toimiva HTTP-yhteys">
+
+        <h3>Yhteystilasäännön poistaminen ja palauttaminen</h3>
+        <img src="Firewall13.png" alt="Yhteys estetty ja palautettu">
+
+        <h2>8. Palomuurin laskurit ja lokitus</h2>
+        <p>Pakettilaskurit ennen porttiskannausta ja sen jälkeen.</p>
+        <img src="Firewall14.png" alt="Palomuurin pakettilaskurit">
+
+        <h2>9. Palomuurisääntöjen pysyvyys</h2>
+        <p>Palomuuri säilyi käytössä uudelleenkäynnistyksen jälkeen.
+        SSH-palvelu ei vielä vastannut ensimmäisessä skannauksessa.</p>
+        <img src="Firewall15.png" alt="Uudelleenkäynnistyksen testaus">
+
+        <h2>10. Lopullinen palomuurikonfiguraatio</h2>
+        <img src="Firewall16.png" alt="Lopulliset palomuurisäännöt">
+
+        <h3>Lopputestaus</h3>
+        <img src="Firewall17.png" alt="Lopputestauksen tulokset">
+
+        <h3>Uudelleenkäynnistys ja lopputestaus</h3>
+        <img src="Firewall18.png" alt="Lopputestaus uudelleenkäynnistyksen jälkeen">
+
+        <p>Palomuurisäännöt säilyivät uudelleenkäynnistyksen yli.
+        Väliaikaiset testipalvelut pysäytettiin ja palomuuri
+        jätettiin käyttöön.</p>
+
+        <a href="/">Etusivu</a>
+    </main>
+</body>
+</html>
