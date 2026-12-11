@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viikkotehtävä 7 - AppArmor</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <main class="page-wrap">
+        <h1>Viikkotehtävä 7 - AppArmor</h1>
+
+        <h2>Palvelimen testaus ilman AppArmoria</h2>
+        <img src="Logger.png" alt="Palvelimen testaus">
+
+        <h2>Palvelimen testaus AppArmorilla</h2>
+        <img src="Logger2.png" alt="AppArmor-profiilin testaus">
+
+        <h2>Tietoturvarajoitukset ja lokit</h2>
+        <p>Lokitiedostoon kirjoittaminen onnistui append-tilassa.
+        Muut testatut toiminnot estettiin odotetusti.</p>
+        <img src="Logger3.png" alt="AppArmor-lokit">
+	<img src="Logger5.png" alt="Append-only-attribuutin testaus">
+
+        <h2>Systemd-palvelu ja uudelleenkäynnistys</h2>
+        <p>Palvelu käynnistyi automaattisesti ja suojaukset
+        säilyivät virtuaalikoneen uudelleenkäynnistyksen jälkeen.</p>
+        <img src="Logger4.png" alt="Systemd ja reboot-testi">
+
+        <p>Palvelu pysäytettiin ja disabloitiin harjoituksen jälkeen.</p>
+
+        <a href="/">Etusivu</a>
+    </main>
+</body>
+</html>

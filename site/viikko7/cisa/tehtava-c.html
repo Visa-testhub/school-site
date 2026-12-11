@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viikkotehtävä 7 - Tehtävä C</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="page-wrap">
+        <h1>Viikkotehtävä 7 - Tehtävä C</h1>
+        <p>CISA:n listalta valitut haavoittuvuudet.</p>
+
+        <h2>CVE-2026-132165 - Drupal Core</h2>
+
+        <p>
+            Drupal on sisällönhallintajärjestelmä, jota yritys
+            voisi käyttää verkkosivujensa ylläpitämiseen
+            Linux-palvelimella.
+        </p>
+
+        <h3>Millaisesta haavoittuvuudesta on kyse?</h3>
+        <p>
+            Kyseessä on Remote Code Execution -haavoittuvuus.
+            Asennusohjelmassa olevan haavoittuvuuden takia hyökkääjä
+	    voi tietyissä tilanteissa yrittää asentaa Drupalin uudelleen ilman
+            kirjautumista. Tämä voi mahdollistaa verkkosivuston
+            haltuunoton tai koodin suorittamisen palvelimella.
+        </p>
+
+        <h3>Milloin haavoittuvuus julkaistiin?</h3>
+        <p>
+            Haavoittuvuudesta julkaistiin tietoturvatiedote
+            18.11.2026 ja sitä havaittiin hyödynnettävän
+            jo 19.11.2026. CISA lisäsi haavoittuvuuden
+            listalleen 24.11.2026.
+        </p>
+
+        <h3>Milloin korjaus tuli saataville?</h3>
+        <p>
+            Korjaus julkaistiin 18.11.2026.
+        </p>
+
+
+        <hr>
+
+        <h2>CVE-2026-120705 - GeoServer</h2>
+
+        <p>
+            GeoServer on open source ohjelma paikkatiedon jakamiseen.
+            Sitä voisi käyttääesimerkiksi karttapalveluita tarjoava yritys.
+        </p>
+
+        <h3>Millaisesta haavoittuvuudesta on kyse?</h3>
+        <p>
+            Kyseessä on XML-injektiohaavoittuvuus.
+            GeoServer ei käsittele käyttäjän syötettä
+            riittävän turvallisesti XML-kyselyissä.
+            Hyökkääjä voi ilman kirjautumista lukea
+            palvelimella olevia tiedostoja, joihin GeoServerillä
+            on lukuoikeus, tai saada palvelimen tekemään
+            verkkopyyntöjä. Yhdessä muiden haavoittuvuuksien
+            kanssa tämä voi mahdollistaa myös koodin
+            suorittamisen etänä.
+        </p>
+
+        <h3>Milloin haavoittuvuus julkaistiin?</h3>
+        <p>
+            Haavoittuvuuden yksityiskohdat julkaistiin
+            23.11.2026. CISA lisäsi sen aktiivisesti
+            hyödynnettyjen haavoittuvuuksien listalle
+            27.11.2026.
+        </p>
+
+        <h3>Milloin korjaus tuli saataville?</h3>
+        <p>
+            Korjaus oli saatavilla 19.10.2026.
+        </p>
+
+        <hr>
+
+        <p>
+            <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities Catalog</a>
+        </p>
+
+        <a href="/">Etusivu</a>
+    </main>
+</body>
+</html>
