@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viikkotehtävä 7 - Tehtävä D</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <main class="page-wrap">
+        <h1>Viikkotehtävä 7 - Tehtävä D</h1>
+
+        <h2>CVE-2026-48930 - Node.js</h2>
+
+        <p>Julkaistu: 26.6.2026</p>
+        <p>CVSS 3.1: 9.8 (NIST)</p>
+
+        <h3>Haavoittuvuus</h3>
+        <p>
+            Haavoittuvuus liittyy Node.js TLS-yhteyksissä
+            käytettävien serveri nimien käsittelyyn.
+            Palvelinnimessä oleva null merkki voi aiheuttaa
+            merkkijonon katkeamisen kesken osoitteen käsittelyn.
+            Haavoittuvuus koski Node.js:n versiosarjoja 22, 24 ja 26.
+        </p>
+
+        <h3>Mitä haavoittuvuus voi aiheuttaa?</h3>
+        <p>
+            Verkkoyhteys voi muodostua eri palvelimelle kuin
+            sovellus olettaa. Tämä voi mahdollistaa palvelinnimeen
+            perustuvien käyttörajoitusten ohittamisen ja tietojen
+            päätymisen väärälle palvelimelle.
+        </p>
+
+        <hr>
+
+        <h2>CVE-2026-123007 - Nginx Open Source</h2>
+
+        <p>Julkaistu: 18.11.2026</p>
+        <p>CVSS 3.1: 8.1</p>
+
+        <h3>Haavoittuvuus</h3>
+        <p>
+            Haavoittuvuus liittyy Nginxin HTTP/2-liikenteen
+            flow hallintaan. Virhe liikenteen käsittelyssä
+            voi aiheuttaa buffer overflown, jolloin tietoa
+            kirjoitetaan sille varatun muistialueen ulkopuolelle.
+            Haavoittuvuus koskee palvelimia, joissa HTTP/2
+            on käytössä.
+        </p>
+
+        <h3>Mitä haavoittuvuus voi aiheuttaa?</h3>
+        <p>
+            Haavoittuvuus voi aiheuttaa palvelinprosessin
+            kaatumisen tai sen muistin korruptoitumisen.
+            Haavoittuvuus voi mahdollistaa
+            myös koodin suorittamisen etänä.
+            Tietoturvatutkijat ovat onnistuneet hyödyntämään
+            haavoittuvuutta testiympäristössä.
+        </p>
+
+        <p>
+            Haavoittuvuus kuuluu NGINX2Root haavoittuvuuskokonaisuuteen,
+            jonka takia jouduin aiemmin päivittämään myös oman
+            kurssipalvelimeni Nginxin. Korjatut Nginx Open Source
+            -versiot ovat 1.30.7 ja 1.31.9.
+            Päivitys oli jo saatavilla Ubuntun paketinhallinnan kautta,
+            joten päivitys onnistui apt update- ja apt upgrade -komennoilla.
+        </p>
+        <a href="/">Etusivu</a>
+    </main>
+</body>
+</html>
